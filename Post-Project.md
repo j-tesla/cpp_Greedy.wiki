@@ -1,4 +1,4 @@
-####Inheritance:
+#### Inheritance:
 The capability of a class to derive properties and characteristics from another class is called Inheritance.
 Inheritance is one of the essential features of Object-Oriented Programming.
 
